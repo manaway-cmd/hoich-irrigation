@@ -1,0 +1,31 @@
+# USA Hoich Irrigation
+
+> Sprinkler installation, repair, spring start-up, and winterization for the Omaha, NE metro, serving residential and commercial customers since 1984. Nine-person crew, BBB Accredited since July 2001 (A+ rating). Phone: (402) 896-5899.
+
+This is a prototype site built as a sample by Clarion Studio and is not yet the business's official site. Facts marked [confirm] are placeholders pending the owner's input. USA Hoich Irrigation's own current site is at usahoichirrigation.org; this prototype is offered as a stronger replacement, not a claim that no site exists.
+
+## Services
+- Sprinkler Repair (/services/sprinkler-repair.html): head, valve, wiring, and mainline repair for existing irrigation systems, residential and commercial, including drip zones.
+- New Installation (/services/new-installation.html): full system design and installation for yards without one, zoned for Omaha's silt-loam soil and rolling terrain.
+- Spring Start-Up (/services/spring-startup.html): pressure test, zone walk, backflow check, and head adjustment, timed to the April 18 average last-frost date.
+- Winterization (/services/winterization.html): compressed-air blow-out before the first hard freeze, timed to the October 21 average first-frost date.
+
+## Service area
+Core metro (fastest response): Omaha (west and central), Elkhorn, Millard, Ralston, La Vista, Papillion, Bellevue, NE, and Council Bluffs, IA. Also serving, per the company's own current site: Lincoln, Columbus, and David City, NE, on a longer-drive schedule. See /service-area.html for the full breakdown.
+
+## Key facts
+- Phone: (402) 896-5899
+- Location: 13512 Giles Rd # A, Omaha, NE 68138
+- Founded in 1984, as stated on the company's own site (usahoichirrigation.org) - over 40 years serving the Omaha area. BBB's own registration file separately dates the business to 1980 (a common gap between an owner's founding story and a formal filing date); the LLC entity was formalized December 2, 2003.
+- Nine employees (BBB file) - a real, substantial local crew, not a one-truck operation.
+- Led by Jim Peters (President) and Rod Bell (Owner/Partner), with Jeannette Anndannandus as Controller - all named on the company's BBB record. A Yellow Pages listing separately names a fourth individual, Al Gangestad, as a co-owner; not corroborated elsewhere and not confirmed current.
+- Brands serviced: Febco, Hunter, Irri-trol, K-rain, Nelson, Netafim, Rain Bird, Toro, Weather-matic.
+- BBB Accredited Business since July 17, 2001, A+ rating.
+- Rated 4.7 out of 5 across 9 reviews on Angi.
+- Residential and commercial work, per the company's own Columbus Area Chamber of Commerce listing: installs, maintenance, and service plans covering spring turn-on, summer checks, fall winterization, and emergency repairs.
+- Nebraska has no state-level irrigation contractor license; contractors register annually with the NE Department of Labor (~$25/yr). NE DHHS mandates annual backflow-prevention testing on irrigation systems connected to potable water.
+- Local soil (Holdrege silt loam) is well-drained, not heavy clay - the real regional risk is overwatering, not runoff. Omaha's loess-bluff terrain also means real slope in many yards.
+- Unconfirmed and left as honest placeholders: insurance coverage, specific license/registration numbers, pricing, business hours, whether the certified backflow test is performed in-house or coordinated with a third party, and the Al Gangestad ownership detail.
+
+## Answers
+See /faq.html for direct question-and-answer pairs on cost, timing, Nebraska licensing/backflow rules, ownership, service area, and common troubleshooting.
